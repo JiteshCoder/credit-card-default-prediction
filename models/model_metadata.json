@@ -1,0 +1,16 @@
+{
+    "project_name": "Credit Card Default Prediction & Risk Analytics",
+    "dataset": "UCI Default of Credit Card Clients",
+    "target": "default payment next month",
+    "selected_algorithm": "Calibrated Gradient Boosting",
+    "calibration_method": "Sigmoid",
+    "random_state": 42,
+    "test_size": 0.2,
+    "classification_threshold": 0.5,
+    "risk_segments": {
+        "Low": "Below 0.10",
+        "Moderate": "0.10 to below 0.25",
+        "High": "0.25 to below 0.50",
+        "Very High": "0.50 or above"
+    }
+}

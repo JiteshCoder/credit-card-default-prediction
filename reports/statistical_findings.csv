@@ -1,0 +1,24 @@
+Feature,Test,P_Value,Significant
+SEX,Chi-Square,4.944678999412044e-12,True
+EDUCATION,Chi-Square,1.2332626245415605e-32,True
+MARRIAGE,Chi-Square,8.825862457577375e-08,True
+LIMIT_BAL,Pearson Correlation,1.3022439532587359e-157,True
+AGE,Pearson Correlation,0.01613684589016493,True
+BILL_AMT1,Pearson Correlation,0.0006673295491221861,True
+BILL_AMT2,Pearson Correlation,0.013957362392433956,True
+BILL_AMT3,Pearson Correlation,0.014769982710722896,True
+BILL_AMT4,Pearson Correlation,0.07855564157651199,False
+BILL_AMT5,Pearson Correlation,0.24163444291383018,False
+BILL_AMT6,Pearson Correlation,0.3521225212306503,False
+PAY_AMT1,Pearson Correlation,1.1464876142241938e-36,True
+PAY_AMT2,Pearson Correlation,3.166656762838645e-24,True
+PAY_AMT3,Pearson Correlation,1.8417702915029898e-22,True
+PAY_AMT4,Pearson Correlation,6.830941601369481e-23,True
+PAY_AMT5,Pearson Correlation,1.2413447727778858e-21,True
+PAY_AMT6,Pearson Correlation,3.033589072770121e-20,True
+PAY_0,Spearman Correlation,0.0,True
+PAY_2,Spearman Correlation,0.0,True
+PAY_3,Spearman Correlation,2.8241927197890777e-254,True
+PAY_4,Spearman Correlation,7.651598768384352e-202,True
+PAY_5,Spearman Correlation,3.7318129943865436e-169,True
+PAY_6,Spearman Correlation,6.741940594265047e-136,True

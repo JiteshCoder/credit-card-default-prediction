@@ -1,0 +1,34 @@
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Keep placeholder files if present
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model artifacts (can be large)
+models/*
+!models/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary and system files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
